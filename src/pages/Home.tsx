@@ -16,7 +16,7 @@ const Home: React.FC = () => {
           <div className="max-w-6xl mx-auto text-center">
             <div className="fade-in-up">
               <h1 className="text-6xl md:text-8xl font-bold gradient-text mb-8 floating">
-                EduBeam
+                SwizoSoft
               </h1>
               <p className="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto">
                 Illuminate your learning journey with cutting-edge courses designed for the future
