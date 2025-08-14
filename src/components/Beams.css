@@ -1,0 +1,53 @@
+.beams-container {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(180deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+  overflow: hidden;
+}
+
+.beam {
+  position: absolute;
+  top: 0;
+  opacity: 0.6;
+  filter: blur(1px);
+  animation: beamPulse var(--beam-speed, 2s) ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+@keyframes beamPulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scaleY(0.8) translateY(10px);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scaleY(1.2) translateY(-10px);
+  }
+}
+
+.beams-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(ellipse at center top, rgba(108, 99, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at center bottom, rgba(108, 99, 255, 0.05) 0%, transparent 50%);
+  animation: glow 4s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
